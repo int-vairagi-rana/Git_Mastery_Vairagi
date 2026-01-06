@@ -1,0 +1,1 @@
+Version: 1.2.0\n Explaination:\n This version is 1.2.0 following semantic versioing rule.\n The major version remains 1 because no breaking changes were introduced.\n The minor version is 2 because to reflect new features and improvements.\n The patch version is 0 because release focuses on features rather than bug fixes.
